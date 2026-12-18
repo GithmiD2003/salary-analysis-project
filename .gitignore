@@ -1,19 +1,30 @@
+
 # Python Virtual Environment
+.venv/
 venv/
 env/
+
+# Python Cache
 __pycache__/
-*.pyc
+*.py[cod]
+.ipynb_checkpoints/
 
 # Data & Databases
 *.sqlite
 *.db
-# Ignore raw data (it can be large), but keep the folder structure
+
+# Ignore raw data but keep folder structure
 data/raw/*
 !data/raw/.gitkeep
+
+# Ignore cleaned data but keep folder structure
 data/clean/*
 !data/clean/.gitkeep
 
 # IDEs
 .vscode/
 .idea/
-.ipynb_checkpoints/
+
+# Operating System
+.DS_Store
+Thumbs.db
